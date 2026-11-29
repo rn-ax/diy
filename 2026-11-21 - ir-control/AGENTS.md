@@ -2,7 +2,7 @@
 
 Infrared control of the home: recording remote-control signals (receiving) and replaying them (transmitting). The transmitting side is a hidden, USB-C-powered ESP32 infrared transmitter, one per room, on a 3D-printed tray that is glued inside any hollow object (a box, a statue base) with only the IR LED visible outside. Home Assistant sends recorded IR commands through it, replacing the room's remote controls.
 
-`docs/design.md` holds the design and the open decisions, and `docs/superpowers/plans/` the implementation plan. The parts the user already owns are in the DIY parts inventory (the `diy-parts` skill); check it before suggesting a part to buy.
+`docs/design.md` holds the design and the open decisions, and `docs/superpowers/plans/` the implementation plan. The parts the user already owns are in the DIY parts inventory (in the `homebox` skill's DIY parts inventory); check it before suggesting a part to buy.
 
 ## Constraints
 
