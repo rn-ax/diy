@@ -4,16 +4,31 @@ First order: a bench setup, one rebuilt candle and the hub. Every part is ordere
 
 | Part | Qty | Search term | What it does |
 |---|---|---|---|
-| CC1101 868 MHz module | 6, from two different sellers | "CC1101 868MHz module" | The sub-GHz radio. It sleeps and wakes itself to listen for the network's sync word. Five go to bench and candles, one to the hub. Many listings are 433 MHz, so check the stated frequency. |
+| CC1101 868 MHz module | 6: 3 castellated boards for the candles and 3 header-pin boards from a second seller for bench and hub | "CC1101 868MHz module" | The sub-GHz radio. It sleeps and wakes itself to listen for the network's sync word. Many listings are 433 MHz, so check the stated frequency. A listing without a pinout picture needs its pads mapped with continuity before power is applied. |
 | PY32F002A board or chip | 4 | "PY32F002A development board" | The candle's MCU. It runs the core logic, talks to the CC1101 over SPI, drives the LED and reads the battery. It runs down to about 2 V. |
 | ST-Link V2 clone | 1 | "ST-Link V2" | Flashes the PY32 over two-wire SWD. |
-| ESP32 dev board | 1 | "ESP32-C3 supermini" | The hub. It runs ESPHome and talks to Home Assistant over Wi-Fi. |
-| AO3400A MOSFET, SOT-23 | 10 | "AO3400A" | Switches the LED from the MCU pin and allows PWM. It turns on fully at about 2 V on its gate (from general knowledge, so check the datasheet). |
-| Warm-white LED, 3 mm | 20 | "3mm warm white LED 2200K" | Test load, and a replacement if the wick LED turns out to flicker by itself. Plain LEDs, since the flicker comes from software. |
-| Breadboard, jumpers, headers, resistors | 1 set | "breadboard dupont kit" | Bench wiring, and the 100 ohm resistor for the wick LED test. |
+| Breadboard and Dupont jumper wires | 1 set | "breadboard dupont kit" | Bench wiring. |
+| Thin silicone hookup wire, 28-30 AWG | 1 set | "30AWG silicone wire" | Short leads between the radio, MCU, LED and battery contacts inside the shell. |
+| Small perfboard | 1 pack | "small perfboard 2x8cm" | Compact mounting for the MCU, the LED transistor and a few passives. |
+| Heat shrink assortment | 1 | "heat shrink tubing kit" | Insulating the leads inside the shell. |
+| Logic analyzer, 8-channel | 1 | "USB logic analyzer 24MHz 8 channel" | Debugging the SPI link to the CC1101. |
+
+Order only if the wick LED test requires it:
+- Warm-white LED, 3 mm, 2200 K ("3mm warm white LED 2200K"), 20 pieces: a replacement if the wick LED flickers by itself and cannot be dimmed.
+- AO3400A MOSFET, SOT-23 ("AO3400A"), 10 pieces: only if a TO-92 transistor from stock does not fit.
+
+## Already on hand
+
+Listed in the DIY parts inventory, so none of it is ordered:
+- UNI-T UT133B multimeter, with a 600.0 µA DC current range at 0.1 µA resolution.
+- A variable DC bench power supply, which stands in for the NiMH cells at 2.4 V on the bench.
+- A soldering iron, helping-hands clip and a soldering kit, and a cordless glue gun.
+- ESP32-C3 Super Mini and ESP32 DevKit boards, either of which serves as the hub.
+- A full range of 1/4 W resistors (including the 100 ohm for the wick LED test) and ceramic and electrolytic capacitors for supply decoupling.
+- TO-92 NPN transistors (BC337, 2N2222A, S8050) that can switch the LED from the MCU pin through a base resistor, to be verified on the bench, and an IRLZ44N logic MOSFET for bench tests.
+- 5 mm white LEDs for bench tests.
+
+Not recorded in the inventory but owned: a stock of small switches, any SPST one of which serves as the battery cut.
 
 Left off the list:
-- A µA meter: the user's multimeter already has a 600.0 µA range.
-- A regulator: NiMH and alkaline cells are within the CC1101's 3.6 V limit.
-- Battery holders: the original base is reused.
-- The battery switch: the user's own stock of switches is used. Any SPST switch small enough for the original switch window works, since it only carries the candle's current.
+- A µA meter, a regulator, battery holders and an ESP32 board.
