@@ -5,7 +5,8 @@ First order: a bench setup, one rebuilt candle and the hub. Every part is ordere
 | Part | Qty | Search term | What it does |
 |---|---|---|---|
 | CC1101 868 MHz module | 6: 3 castellated boards for the candles and 3 header-pin boards from a second seller for bench and hub | "CC1101 868MHz module" | The sub-GHz radio. It sleeps and wakes itself to listen for the network's sync word. Many listings are 433 MHz, so check the stated frequency. A listing without a pinout picture needs its pads mapped with continuity before power is applied. |
-| PY32F002A board or chip | 4 | "PY32F002A development board" | The candle's MCU. It runs the core logic, talks to the CC1101 over SPI, drives the LED and reads the battery. It runs down to about 2 V. |
+| PY32F002AW15S6TU (SOP16) | 4 | "PY32F002AW15S6TU" | The candle's MCU. It runs the core logic, talks to the CC1101 over SPI, drives the LED and reads the battery. It runs down to about 2 V. SOP16 has 1.27 mm pitch, so it is hand-solderable, and it has pins for SPI, the wake line, the LED and SWD. The SOP8 variant has too few pins and the QFN16 is hard to solder by hand. |
+| SOP16-to-DIP adapter board | 4 | "SOP16 to DIP adapter" | Mounts the SOP16 chip on a pitch that fits a breadboard or perfboard. |
 | ST-Link V2 clone | 1 | "ST-Link V2" | Flashes the PY32 over two-wire SWD. |
 | Dupont jumper wires, male-male and male-female | 1 set | "dupont jumper wire kit" | Bench wiring on the breadboards already owned. |
 | Thin silicone hookup wire, 28-30 AWG | 1 set | "30AWG silicone wire" | Short leads between the radio, MCU, LED and battery contacts inside the shell. |
