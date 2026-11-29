@@ -7,7 +7,7 @@ First order: a bench setup, one rebuilt candle and the hub. Every part is ordere
 | CC1101 868 MHz module | 6: 3 castellated boards for the candles and 3 header-pin boards from a second seller for bench and hub | "CC1101 868MHz module" | The sub-GHz radio. It sleeps and wakes itself to listen for the network's sync word. Many listings are 433 MHz, so check the stated frequency. A listing without a pinout picture needs its pads mapped with continuity before power is applied. |
 | PY32F002A board or chip | 4 | "PY32F002A development board" | The candle's MCU. It runs the core logic, talks to the CC1101 over SPI, drives the LED and reads the battery. It runs down to about 2 V. |
 | ST-Link V2 clone | 1 | "ST-Link V2" | Flashes the PY32 over two-wire SWD. |
-| Breadboard and Dupont jumper wires | 1 set | "breadboard dupont kit" | Bench wiring. |
+| Dupont jumper wires, male-male and male-female | 1 set | "dupont jumper wire kit" | Bench wiring on the breadboards already owned. |
 | Thin silicone hookup wire, 28-30 AWG | 1 set | "30AWG silicone wire" | Short leads between the radio, MCU, LED and battery contacts inside the shell. |
 | Small perfboard | 1 pack | "small perfboard 2x8cm" | Compact mounting for the MCU, the LED transistor and a few passives. |
 | Heat shrink assortment | 1 | "heat shrink tubing kit" | Insulating the leads inside the shell. |
@@ -28,7 +28,7 @@ Listed in the DIY parts inventory, so none of it is ordered:
 - TO-92 NPN transistors (BC337, 2N2222A, S8050) that can switch the LED from the MCU pin through a base resistor, to be verified on the bench, and an IRLZ44N logic MOSFET for bench tests.
 - 5 mm white LEDs for bench tests.
 
-Not recorded in the inventory but owned: a stock of small switches, any SPST one of which serves as the battery cut.
+Not recorded in the inventory but owned: several breadboards (one with rows A-J and 60 columns) and a stock of small switches, any SPST one of which serves as the battery cut.
 
 Left off the list:
 - A µA meter, a regulator, battery holders and an ESP32 board.
